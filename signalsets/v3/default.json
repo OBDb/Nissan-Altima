@@ -3,24 +3,24 @@
     { "hdr": "7E0", "type": "engine" }
   ],
   "commands": [
-{ "hdr": "707", "rax": "727", "cmd": {"22": "0103"}, "freq": 0.1, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2026 },
+{ "hdr": "707", "rax": "727", "cmd": {"22": "0103"}, "freq": 0.1, "dbgfilter": { "to": 2019, "years": [2022], "from": 2026 },
   "signals": [
     {"id": "ALTIMA_TURN_SIGNAL_RIGHT", "path": "Control", "fmt": {          "len": 1, "max": 1, "unit": "offon" }, "name": "Right turn signal"},
     {"id": "ALTIMA_TURN_SIGNAL_LEFT",  "path": "Control", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "offon" }, "name": "Left turn signal"}
   ]},
-{ "hdr": "723", "rax": "735", "cmd": {"22": "0101"}, "freq": 0.1, "dbgfilter": { "to": 2018, "years": [2021, 2022], "from": 2026 },
+{ "hdr": "723", "rax": "735", "cmd": {"22": "0101"}, "freq": 0.1, "dbgfilter": { "to": 2018, "years": [2022], "from": 2026 },
   "signals": [
     {"id": "ALTIMA_YAW_RATE", "path": "Control", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "degrees" }, "name": "Yaw rate"}
   ]},
-{ "hdr": "723", "rax": "735", "cmd": {"22": "0107"}, "freq": 0.1, "dbgfilter": { "to": 2018, "years": [2021, 2022], "from": 2026 },
+{ "hdr": "723", "rax": "735", "cmd": {"22": "0107"}, "freq": 0.1, "dbgfilter": { "to": 2018, "years": [2022], "from": 2026 },
   "signals": [
     {"id": "ALTIMA_RADAR_DISTANCE", "path": "Cruise control", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "meters" }, "name": "Radar distance"}
   ]},
-{ "hdr": "723", "rax": "735", "cmd": {"22": "0108"}, "freq": 0.1, "dbgfilter": { "to": 2018, "years": [2021, 2022], "from": 2026 },
+{ "hdr": "723", "rax": "735", "cmd": {"22": "0108"}, "freq": 0.1, "dbgfilter": { "to": 2018, "years": [2022], "from": 2026 },
   "signals": [
     {"id": "ALTIMA_RADAR_SPEED", "path": "Cruise control", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "metersPerSecond" }, "name": "Relative speed"}
   ]},
-{ "hdr": "723", "rax": "735", "cmd": {"22": "0110"}, "freq": 0.1, "dbgfilter": { "to": 2018, "years": [2021, 2022], "from": 2026 },
+{ "hdr": "723", "rax": "735", "cmd": {"22": "0110"}, "freq": 0.1, "dbgfilter": { "to": 2018, "years": [2022], "from": 2026 },
   "signals": [
     {"id": "ALTIMA_STEER_ANGLE", "path": "Control", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle", "description": "Negative values are clockwise, positive values are counter-clockwise."}
   ]},

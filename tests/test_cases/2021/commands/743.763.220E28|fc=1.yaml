@@ -1,0 +1,8 @@
+command_id: 743.763.220E28|fc=1
+test_cases:
+- expected_values:
+    ALTIMA_TP_RL_743: null
+  response: '76304620E2800'
+- expected_values:
+    ALTIMA_TP_RL_743: 29.75
+  response: '76304620E2877'

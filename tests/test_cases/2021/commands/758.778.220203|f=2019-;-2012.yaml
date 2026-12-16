@@ -1,0 +1,8 @@
+command_id: 758.778.220203|f=2019-;-2012
+test_cases:
+- expected_values:
+    ALTIMA_TP_RR: null
+  response: '7780462020300'
+- expected_values:
+    ALTIMA_TP_RR: 30
+  response: '7780462020378'

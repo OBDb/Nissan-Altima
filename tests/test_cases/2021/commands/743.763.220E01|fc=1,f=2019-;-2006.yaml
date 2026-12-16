@@ -1,0 +1,5 @@
+command_id: 743.763.220E01|fc=1,f=2019-;-2006
+test_cases:
+- expected_values:
+    ALTIMA_ODO: 110766
+  response: 76306620E0101B0AE

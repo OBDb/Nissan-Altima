@@ -4,3 +4,7 @@ test_cases:
     ALTIMA_TURN_SIGNAL_LEFT: 0
     ALTIMA_TURN_SIGNAL_RIGHT: 0
   response: '7270462010300'
+- expected_values:
+    ALTIMA_TURN_SIGNAL_LEFT: 0
+    ALTIMA_TURN_SIGNAL_RIGHT: 1
+  response: '7270462010380'

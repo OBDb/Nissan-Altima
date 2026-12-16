@@ -4,6 +4,9 @@ test_cases:
     ALTIMA_YAW_RATE: 0
   response: '735056201010000'
 - expected_values:
+    ALTIMA_YAW_RATE: 0.2
+  response: '735056201010002'
+- expected_values:
     ALTIMA_YAW_RATE: 2
   response: '735056201010014'
 - expected_values:

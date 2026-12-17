@@ -10,11 +10,17 @@ test_cases:
     ALTIMA_STEER_ANGLE: 3.4
   response: '735056201100022'
 - expected_values:
+    ALTIMA_STEER_ANGLE: 41.7
+  response: 7350562011001A1
+- expected_values:
     ALTIMA_STEER_ANGLE: 360
   response: '735056201100E10'
 - expected_values:
     ALTIMA_STEER_ANGLE: -141
   response: 73505620110FA7E
+- expected_values:
+    ALTIMA_STEER_ANGLE: -17.4
+  response: 73505620110FF52
 - expected_values:
     ALTIMA_STEER_ANGLE: -9.7
   response: 73505620110FF9F

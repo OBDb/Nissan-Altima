@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ALTIMA_ODO: 110766
   response: 76306620E0101B0AE
+- expected_values:
+    ALTIMA_ODO: 110771
+  response: 76306620E0101B0B3

@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.22110C|din=C0,dout=81
+test_cases:
+- expected_values:
+    ALTIMA_TCM_ATF_T: 71
+  response: 7E90462110C6F
+- expected_values:
+    ALTIMA_TCM_ATF_T: 72
+  response: 7E90462110C70
+- expected_values:
+    ALTIMA_TCM_ATF_T: 73
+  response: 7E90462110C71
+- expected_values:
+    ALTIMA_TCM_ATF_T: 74
+  response: 7E90462110C72
+- expected_values:
+    ALTIMA_TCM_ATF_T: 75
+  response: 7E90462110C73
+- expected_values:
+    ALTIMA_TCM_ATF_T: 76
+  response: 7E90462110C74

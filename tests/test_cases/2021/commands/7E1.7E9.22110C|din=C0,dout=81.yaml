@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     ALTIMA_TCM_ATF_T: 76
   response: 7E90462110C74
+- expected_values:
+    ALTIMA_TCM_ATF_T: 79
+  response: 7E90462110C77
+- expected_values:
+    ALTIMA_TCM_ATF_T: 80
+  response: 7E90462110C78

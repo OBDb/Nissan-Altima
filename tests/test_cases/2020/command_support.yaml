@@ -130,6 +130,7 @@ supported_commands_by_ecu:
   - 0145:TP_R
   - 0147:TP_B
   - 0151:FUEL_TYP
+  - 7E1.7E9.22110C|din=C0,dout=81:ALTIMA_TCM_ATF_T
 unsupported_commands_by_ecu:
   "743":
   - 743.763.2101|fc=1:ALTIMA_MTR_ODO
@@ -144,3 +145,5 @@ unsupported_commands_by_ecu:
   - 7E0.7E8.221186
   - 7E0.7E8.221205|din=C0,dout=81:ALTIMA_MAF_V_B2
   - 7E0.7E8.221266
+  "7E1":
+  - 7E1.7E9.223048|din=C0,dout=81:ALTIMA_ATF_T_3048
